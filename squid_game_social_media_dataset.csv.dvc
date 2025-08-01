@@ -1,0 +1,5 @@
+outs:
+- md5: 115cdf6e81155970e9ea1287db67dd90
+  size: 66443
+  hash: md5
+  path: squid_game_social_media_dataset.csv
